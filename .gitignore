@@ -66,3 +66,7 @@ site/build-meta.js
 
 .venv_wsl/
 .venv/
+
+.pt
+.pth
+.safetensors
